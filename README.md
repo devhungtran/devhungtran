@@ -1,79 +1,54 @@
-<!-- Header sóng animation -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:7F00FF,100:E100FF&height=220&section=header&text=Hung%20Tran&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20Phu%20Yen%2C%20Viet%20Nam&descAlignY=58&descSize=20" width="100%"/>
+<!-- Header sóng xanh mầm -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D8F5A2,50:6BBF3B,100:1F7A36&height=220&section=header&text=Hung%20Tran&fontSize=70&fontColor=FFFBEA&animation=fadeIn&fontAlignY=38&desc=Social%20Media%20Specialist%20%F0%9F%8C%B1&descAlignY=58&descSize=22" width="100%"/>
 
-<!-- Dòng chữ gõ phím -->
+<!-- Dòng chữ tự gõ -->
 <p align="center">
   <a href="https://github.com/devhungtran">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=600&lines=Hey!+Nice+to+see+you+%F0%9F%91%8B;I'm+Hung+Tran+%F0%9F%87%BB%F0%9F%87%B3;Fullstack+Developer+%F0%9F%92%BB;Thinking+in+Go+%26+JavaScript+%F0%9F%A7%A0;React+%7C+Angular+%7C+NestJS+%7C+Node.js;Always+learning+new+things+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Be+Vietnam+Pro&weight=600&size=24&duration=3000&pause=900&color=3A9638&center=true&vCenter=true&width=650&lines=Xin+ch%C3%A0o!+Nice+to+see+you+%F0%9F%91%8B;I'm+Hung+Tran+from+Phu+Yen%2C+Viet+Nam+%F0%9F%87%BB%F0%9F%87%B3;Social+Media+Specialist+%F0%9F%8C%B1;Content+%E2%80%A2+Community+%E2%80%A2+Growth;Turning+ideas+into+engagement+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
-<!-- Bộ não neuron + Go & JS bay quanh -->
+<!-- Mầm cây lớn dần + tương tác bay lên -->
 <p align="center">
-  <img src="./assets/brain.svg" width="100%" alt="Brain thinking in Go and JavaScript"/>
+  <img src="./assets/sprout.svg" width="100%" alt="A sprout growing with likes, comments and shares"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=devhungtran&label=Profile%20views&color=7F00FF&style=for-the-badge" alt="profile views"/>
-  <a href="https://github.com/devhungtran?tab=followers"><img src="https://img.shields.io/github/followers/devhungtran?label=Followers&style=for-the-badge&color=00C9FF&logo=github" alt="followers"/></a>
-</p>
-
----
-
-## <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> About me
-
-<img align="right" alt="coding" width="360" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
-
-- 👨‍💻 Fullstack developer từ <img src="https://cdn-icons-png.flaticon.com/512/5959/5959416.png" width="13"/> **Phu Yen, Viet Nam**
-- 🌱 Đang học và đào sâu về **System Design, Cloud & DevOps**
-- ⚡ Thích xây dựng sản phẩm web nhanh, đẹp và dễ dùng
-- 🤝 Sẵn sàng hợp tác trong các dự án open source
-- 💬 Hỏi mình về **React, Angular, NestJS, Node.js, GraphQL**
-
-<br clear="right"/>
-
----
-
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="28"/> Things I code with
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=go,js,ts,html,sass,react,redux,angular,styledcomponents,nodejs,nestjs,graphql,mongodb&perline=13" />
-  </a>
-  <br/>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,gcp,heroku,githubactions,git,npm,webpack,rollup,d3,prettier&perline=10" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=devhungtran&label=Profile%20views&color=6BBF3B&style=for-the-badge" alt="profile views"/>
+  <a href="https://socialmedia.vn"><img src="https://img.shields.io/badge/Website-socialmedia.vn-1F7A36?style=for-the-badge&logo=googlechrome&logoColor=FFFBEA" alt="website"/></a>
+  <a href="https://x.com/devhungtran"><img src="https://img.shields.io/badge/@devhungtran-3A9638?style=for-the-badge&logo=x&logoColor=FFFBEA" alt="X"/></a>
 </p>
 
 ---
 
-## 📊 GitHub Stats
+## 🌱 Về mình
+
+Mình là **Hung Tran**, làm social media đến từ <img src="https://cdn-icons-png.flaticon.com/512/5959/5959416.png" width="13"/> **Phu Yen, Viet Nam**.
+
+Với mình, một trang mạng xã hội cũng giống như một cái mầm cây. Nó cần được chăm mỗi ngày bằng nội dung có ích và những cuộc trò chuyện thật với người theo dõi. Như vậy cộng đồng mới lớn lên một cách bền vững.
+
+- 🪴 **Kể chuyện thương hiệu** bằng nội dung gần gũi, dễ chia sẻ
+- 💬 **Trò chuyện với cộng đồng** thay vì chỉ đăng bài
+- 📈 **Lớn lên từng chút một** dựa trên số liệu và phản hồi thật
+- 🇻🇳 **Lan tỏa** văn hóa và con người Việt Nam tới bạn bè khắp nơi
+
+---
+
+## 📱 Nơi mình hoạt động
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=devhungtran&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devhungtran&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=devhungtran&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=devhungtran&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
-## 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=devhungtran&theme=onedark&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" />
+  <img src="https://img.shields.io/badge/Facebook-1F7A36?style=for-the-badge&logo=facebook&logoColor=FFFBEA"/>
+  <img src="https://img.shields.io/badge/TikTok-3A9638?style=for-the-badge&logo=tiktok&logoColor=FFFBEA"/>
+  <img src="https://img.shields.io/badge/Instagram-5FB63C?style=for-the-badge&logo=instagram&logoColor=FFFBEA"/>
+  <img src="https://img.shields.io/badge/YouTube-6BBF3B?style=for-the-badge&logo=youtube&logoColor=FFFBEA"/>
+  <img src="https://img.shields.io/badge/X-86CC52?style=for-the-badge&logo=x&logoColor=1F7A36"/>
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1000&color=00C9FF&center=true&vCenter=true&width=500&lines=Thanks+for+visiting!+%E2%9D%A4%EF%B8%8F;Have+a+nice+day+%E2%9C%A8" alt="Thanks"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=22&duration=4000&pause=1200&color=6BBF3B&center=true&vCenter=true&width=650&lines=%22Content+is+king%2C+community+is+the+kingdom%22;C%E1%BA%A3m+%C6%A1n+b%E1%BA%A1n+%C4%91%C3%A3+gh%C3%A9+th%C4%83m!+%F0%9F%8C%B1" alt="Quote"/>
 </p>
 
-<!-- Footer sóng animation -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E100FF,50:7F00FF,100:00C9FF&height=120&section=footer&animation=twinkling" width="100%"/>
+<!-- Footer sóng xanh mầm -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F7A36,50:6BBF3B,100:D8F5A2&height=120&section=footer&animation=twinkling" width="100%"/>
